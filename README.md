@@ -43,6 +43,6 @@ python src/2_prompt_withllm.py
 ├── outputs/ # Survival results 
 └── requirements.txt 
 ```
-
+## Acknowledgments
 Prompt structure adapted from [XAIstories](https://github.com/ADMAntwerp/XAIstories).
  

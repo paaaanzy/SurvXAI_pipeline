@@ -1,14 +1,6 @@
 
-# SurvXAI: Narrative-based explainable AI for precision oncology survival prediction
+# SurvXAI
 
-  
-
-## Overview
-This repository accompanies the paper "Narrative-based Explainable AI for Precision Oncology Survival Prediction". 
-SurvXAI is a pipeline that: 
-1. Trains Random Survival Forest (RSF) for survival prediction 
-2. Extracts patient-specific feature contributions using SurvSHAP(t) 
-3. Generates natural language explanations via locally deployed LLMs
 
 ## Installation 
 ```bash 
@@ -43,6 +35,5 @@ python src/2_prompt_withllm.py
 ├── outputs/ # Survival results 
 └── requirements.txt 
 ```
-## Acknowledgments
-Prompt structure adapted from [XAIstories](https://github.com/ADMAntwerp/XAIstories).
+
  
